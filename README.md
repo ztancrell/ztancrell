@@ -80,11 +80,11 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 
 ## Recently active
 <!-- ACTIVE:START -->
+- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-11-29
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-11-29
+- [**synergy-tools**](https://github.com/ztancrell/synergy-tools): 2026-11-29
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-11-29
 - [**fastcompmgr**](https://github.com/ztancrell/fastcompmgr): 2026-11-29
-- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-11-28
-- [**xserver**](https://github.com/ztancrell/xserver): 2026-11-27
 <!-- ACTIVE:END -->
 
 ## Contact
