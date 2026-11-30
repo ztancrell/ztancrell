@@ -13,8 +13,10 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 ## Upstream
 **11 merged PRs**, plus one sync merge, across [XLibre](https://github.com/X11Libre/xserver/pulls?q=is%3Apr+is%3Amerged+author%3Aztancrell), [VibeDarling](https://github.com/VibeDarling), an active fork of [Darling](https://github.com/darlinghq/darling) ([darling](https://github.com/VibeDarling/darling/pulls?q=is%3Apr+is%3Amerged+author%3Aztancrell), [darling-xnu](https://github.com/VibeDarling/darling-xnu/pull/62), [darling-Libsystem](https://github.com/VibeDarling/darling-Libsystem/pull/3), [darling-Libinfo](https://github.com/VibeDarling/darling-Libinfo/pull/1)) and [darling-lol](https://github.com/lucannez64/darling-lol/pulls?q=is%3Apr+is%3Amerged+author%3Aztancrell). Details per repo below.
 
+**Open:** XLibre [#4024](https://github.com/X11Libre/xserver/pull/4024) and backports of #4229 to the 25.0, 25.1 and 25.2 release branches ([#4244](https://github.com/X11Libre/xserver/pull/4244), [#4243](https://github.com/X11Libre/xserver/pull/4243), [#4242](https://github.com/X11Libre/xserver/pull/4242)); CachyOS [scx-manager#32](https://github.com/CachyOS/scx-manager/pull/32) and [CachyOS-PKGBUILDS#2122](https://github.com/CachyOS/CachyOS-PKGBUILDS/pull/2122); [project-falcon#1](https://github.com/icywire/project-falcon/pull/1).
+
 ## Skills
-- **Built with:** ![Python](https://img.shields.io/badge/Python-blue?logo=python&style=flat-square) ![AutoHotkey](https://img.shields.io/badge/AutoHotkey-green?logo=autohotkey&style=flat-square) ![C++](https://img.shields.io/badge/C++-black?logo=cplusplus&style=flat-square) ![C](https://img.shields.io/badge/C-grey?logo=c&style=flat-square) ![Rust](https://img.shields.io/badge/Rust-black?logo=rust&style=flat-square) ![Objective-C](https://img.shields.io/badge/Objective--C-blue?logo=apple&style=flat-square) ![CSS](https://img.shields.io/badge/CSS-orange?logo=css&style=flat-square) ![Bash](https://img.shields.io/badge/Bash-grey?logo=gnubash&style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-blue?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00IDVsOCA3LTggN00xMyAxOWg4Ii8+PC9zdmc+&style=flat-square)
+- **Built with:** ![Python](https://img.shields.io/badge/Python-blue?logo=python&style=flat-square) ![AutoHotkey](https://img.shields.io/badge/AutoHotkey-green?logo=autohotkey&style=flat-square) ![C++](https://img.shields.io/badge/C++-black?logo=cplusplus&style=flat-square) ![C](https://img.shields.io/badge/C-grey?logo=c&style=flat-square) ![Rust](https://img.shields.io/badge/Rust-black?logo=rust&style=flat-square) ![Java](https://img.shields.io/badge/Java-red?logo=openjdk&style=flat-square) ![Perl](https://img.shields.io/badge/Perl-blue?logo=perl&style=flat-square) ![Lua](https://img.shields.io/badge/Lua-darkblue?logo=lua&style=flat-square) ![Objective-C](https://img.shields.io/badge/Objective--C-blue?logo=apple&style=flat-square) ![CSS](https://img.shields.io/badge/CSS-orange?logo=css&style=flat-square) ![Bash](https://img.shields.io/badge/Bash-grey?logo=gnubash&style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-blue?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00IDVsOCA3LTggN00xMyAxOWg4Ii8+PC9zdmc+&style=flat-square)
 - **Tools:** ![Linux](https://img.shields.io/badge/Linux-orange?logo=linux&style=flat-square) ![Windows](https://img.shields.io/badge/Windows-blue?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDBoMTF2MTFIMHpNMTMgMGgxMXYxMUgxM3pNMCAxM2gxMXYxMUgwek0xMyAxM2gxMXYxMUgxM3oiLz48L3N2Zz4=&style=flat-square) ![macOS](https://img.shields.io/badge/macOS-black?logo=apple&style=flat-square) ![Git](https://img.shields.io/badge/Git-red?logo=git&style=flat-square) ![X11](https://img.shields.io/badge/X11-grey?logo=xdotorg&style=flat-square) ![AI-assisted](https://img.shields.io/badge/AI--assisted-blueviolet?style=flat-square)
 
 
@@ -29,6 +31,7 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
   - [**fastcompmgr**](https://github.com/ztancrell/fastcompmgr) `C` *AI-assisted*: my fork of a fast compositor for X11.
   - [**tint2**](https://github.com/ztancrell/tint2) `C` *AI-assisted*: my spin of the [tint2](https://gitlab.com/o9000/tint2) panel.
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix) `Shell` *AI-assisted*: my own Artix (OpenRC) setup: a local pacman repo with CachyOS gaming improvements, OpenRC scripts and my homestead X stack.
+- [**scx-manager**](https://github.com/ztancrell/scx-manager) `C++` *AI-assisted*: my fork of [CachyOS's scx-manager](https://github.com/CachyOS/scx-manager), a GUI for managing sched-ext CPU schedulers. Open upstream: [#32](https://github.com/CachyOS/scx-manager/pull/32).
 - [**dotfiles**](https://github.com/ztancrell/dotfiles) `Shell` *AI-assisted*: my dotfiles.
 - [**DNS-TLS Relay**](https://github.com/ztancrell/dns-tls-relay) `Python/Bash` *AI-assisted*: a fork of [DOWRIGHTTV's DNS-TLS Relay](https://github.com/DOWRIGHTTV/dns-tls-relay) that adds color output and a setup script.
 - [**dns-tls-relay-assistant**](https://github.com/ztancrell/dns-tls-relay-assistant) `Shell` *by hand, AI-improved*: a script that makes DOWRIGHTTV's DNS-TLS Relay (a privacy proxy) easy to set up and run.
@@ -49,6 +52,10 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 ### Reverse engineering
 - [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs) `Java` *AI-assisted*: replacing [Ghidra](https://github.com/NationalSecurityAgency/ghidra)'s Java codebase with Rust, piece by piece, as a headless reverse engineering tool. Early days: most of the code is still upstream Java.
 
+### Security
+<sub>Private for now.</sub>
+- **ac-sandbox** `Python/C` *AI-assisted*: an attestable Wine game sandbox, a prototype user-mode alternative to kernel anti-cheat.
+
 ### Browser & privacy
 - [**AuroraFX**](https://github.com/ztancrell/AuroraFX) `CSS` *by hand, AI-improved*: a customChrome.css mod for the [zapsCoolPhotonTheme](https://github.com/zapSNH/zapsCoolPhotonTheme) Firefox theme.
 - [**filterlists**](https://github.com/ztancrell/filterlists) `uBO filters` *by hand, AI-improved*: uBlock Origin filters that whitelist ads on DuckDuckGo, Startpage and Swisscows to support them.
@@ -59,6 +66,7 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 - **MX vs ATV Reflex: Retuned** `C` *AI-assisted*: fan remaster patch for MX vs ATV Reflex (PC) that rewrites the game code in readable C, hooked in through `dinput8.dll`.
 - **Mercenaries 2: Rearmed** `C++` *AI-assisted*: fan decompilation of Mercenaries 2: World in Flames (PC), rewritten in readable C++ and loaded as a mod runtime plugin.
 - **vkMercs: Mercenaries 1 Reimagined** `C++` *AI-assisted*: unofficial PC port of the Xbox/PS2-only Mercenaries: Playground of Destruction, with a new Vulkan renderer and expanded sandbox.
+- **true-fp-hatred** `C++` *AI-assisted*: unofficial first-person mod for Hatred (native Linux, UE4), loaded with `LD_PRELOAD`. Puts the camera at the hero's eyes; F6 switches back to top-down.
 
 <!-- NEW:START -->
 <!-- NEW:END -->
