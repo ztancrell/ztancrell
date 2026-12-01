@@ -24,7 +24,7 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 ## Projects
 
 ### Linux & desktop
-- [**homestead**](https://github.com/ztancrell/homestead) `Perl` *AI-assisted*: my patched X11 desktop stack, built from source and running daily on Artix Linux (OpenRC).
+- [**homestead**](https://github.com/ztancrell/homestead) `Shell` *AI-assisted*: my patched X11 desktop stack, built from source and running daily on Artix Linux (OpenRC).
   - [**xserver**](https://github.com/ztancrell/xserver) `C` *AI-assisted*: my fork of the [XLibre](https://github.com/X11Libre/xserver) X server. Merged upstream: [#4023](https://github.com/X11Libre/xserver/pull/4023), [#4229](https://github.com/X11Libre/xserver/pull/4229).
     - [**xf86-input-libinput**](https://github.com/ztancrell/xf86-input-libinput) `C` *AI-assisted*: its libinput input driver.
     - [**xf86-video-amdgpu**](https://github.com/ztancrell/xf86-video-amdgpu) `C` *AI-assisted*: its AMDGPU video driver.
@@ -32,7 +32,7 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
   - [**fastcompmgr**](https://github.com/ztancrell/fastcompmgr) `C` *AI-assisted*: my fork of a fast compositor for X11.
   - [**tint2**](https://github.com/ztancrell/tint2) `C` *AI-assisted*: my spin of the [tint2](https://gitlab.com/o9000/tint2) panel.
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix) `Shell` *AI-assisted*: my own Artix (OpenRC) setup: a local pacman repo with CachyOS gaming improvements, OpenRC scripts and my homestead X stack.
-- [**scx-manager**](https://github.com/ztancrell/scx-manager) `C++` *AI-assisted*: my fork of [CachyOS's scx-manager](https://github.com/CachyOS/scx-manager), a GUI for managing sched-ext CPU schedulers. Open upstream: [#32](https://github.com/CachyOS/scx-manager/pull/32).
+- [**scx-manager**](https://github.com/ztancrell/scx-manager) `CMake` *AI-assisted*: my fork of [CachyOS's scx-manager](https://github.com/CachyOS/scx-manager), a GUI for managing sched-ext CPU schedulers. Open upstream: [#32](https://github.com/CachyOS/scx-manager/pull/32).
 - [**dotfiles**](https://github.com/ztancrell/dotfiles) `Shell` *AI-assisted*: my dotfiles.
 - [**DNS-TLS Relay**](https://github.com/ztancrell/dns-tls-relay) `Python/Bash` *AI-assisted*: a fork of [DOWRIGHTTV's DNS-TLS Relay](https://github.com/DOWRIGHTTV/dns-tls-relay) that adds color output and a setup script.
 - [**dns-tls-relay-assistant**](https://github.com/ztancrell/dns-tls-relay-assistant) `Shell` *by hand, AI-improved*: a script that makes DOWRIGHTTV's DNS-TLS Relay (a privacy proxy) easy to set up and run.
@@ -70,6 +70,8 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 - **true-fp-hatred** `C++` *AI-assisted*: unofficial first-person mod for Hatred (native Linux, UE4), loaded with `LD_PRELOAD`. Puts the camera at the hero's eyes; F6 switches back to top-down.
 
 <!-- NEW:START -->
+### New
+- [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen) `Java`: Java project imported from Codeberg
 <!-- NEW:END -->
 
 <details>
@@ -91,9 +93,9 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 <!-- ACTIVE:START -->
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-11-30
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-11-30
-- [**tint2**](https://github.com/ztancrell/tint2): 2026-11-29
-- [**xserver**](https://github.com/ztancrell/xserver): 2026-11-29
-- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-11-29
+- [**xserver**](https://github.com/ztancrell/xserver): 2026-11-30
+- [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen): 2026-11-30
+- [**xf86-input-libinput**](https://github.com/ztancrell/xf86-input-libinput): 2026-11-30
 <!-- ACTIVE:END -->
 
 ## Contact
