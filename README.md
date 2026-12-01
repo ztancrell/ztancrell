@@ -81,7 +81,7 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 - [**youtube-minimal**](https://github.com/ztancrell/youtube-minimal) `uBO filters` *AI-assisted*: a uBlock Origin filter list that strips YouTube down to a minimal, lightweight page.
 
 ### Game mods
-- [**FNV ENB Cleaner**](https://www.nexusmods.com/newvegas/mods/82106) `PowerShell` *by hand*: removes [enbseries](http://enbdev.com/download.html) files from a Fallout: New Vegas install. 🌟 3k unique downloads!
+- [**FNV ENB Cleaner**](https://www.nexusmods.com/newvegas/mods/82106) `PowerShell` *by hand*: removes [enbseries](http://enbdev.com/download.html) files from a Fallout: New Vegas install.
 
 ### Game decomps, rewrites & ports
 <sub>Private for now. Each needs your own copy of the game.</sub>
