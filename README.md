@@ -10,10 +10,28 @@ I spend most of my time on Linux, tinkering with the parts most people never tou
 
 I use AI as a tool, not something I trust blindly. I decide what to build, then test what it produces and run it on my own machines until it holds up. If it fails my checks, it doesn't ship. That's how my recent upstream fixes got merged. Every project below is tagged *by hand*, *AI-assisted* or *by hand, AI-improved*, so you can see which is which.
 
-## Upstream
-**11 merged PRs**, plus one sync merge, across [XLibre](https://github.com/X11Libre/xserver/pulls?q=is%3Apr+is%3Amerged+author%3Aztancrell), [VibeDarling](https://github.com/VibeDarling), an active fork of [Darling](https://github.com/darlinghq/darling) ([darling](https://github.com/VibeDarling/darling/pulls?q=is%3Apr+is%3Amerged+author%3Aztancrell), [darling-xnu](https://github.com/VibeDarling/darling-xnu/pull/62), [darling-Libsystem](https://github.com/VibeDarling/darling-Libsystem/pull/3), [darling-Libinfo](https://github.com/VibeDarling/darling-Libinfo/pull/1)) and [darling-lol](https://github.com/lucannez64/darling-lol/pulls?q=is%3Apr+is%3Amerged+author%3Aztancrell). Details per repo below.
+## Highlights
+- **11 merged upstream PRs** in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
+- **My own X11 desktop stack:** [homestead](https://github.com/ztancrell/homestead), my patched XLibre server, drivers, window manager and panel, built from source and running daily on Artix.
+- **[The 70-Watt Ceiling](https://ztancrell.github.io/mbp16-power-findings/):** why a 2019 16" MacBook Pro cuts power in games under Boot Camp, and what fixes it.
+- **[FNV ENB Cleaner](https://www.nexusmods.com/newvegas/mods/82106):** a PowerShell tool I wrote by hand, with 3k unique downloads.
 
-**Open:** XLibre [#4024](https://github.com/X11Libre/xserver/pull/4024) and backports of #4229 to the 25.0, 25.1 and 25.2 release branches ([#4244](https://github.com/X11Libre/xserver/pull/4244), [#4243](https://github.com/X11Libre/xserver/pull/4243), [#4242](https://github.com/X11Libre/xserver/pull/4242)); CachyOS [scx-manager#32](https://github.com/CachyOS/scx-manager/pull/32) and [CachyOS-PKGBUILDS#2122](https://github.com/CachyOS/CachyOS-PKGBUILDS/pull/2122); [project-falcon#1](https://github.com/icywire/project-falcon/pull/1).
+## Upstream
+**11 merged PRs**, plus one sync merge, in [XLibre](https://github.com/X11Libre/xserver), [VibeDarling](https://github.com/VibeDarling) (an active fork of [Darling](https://github.com/darlinghq/darling)) and [darling-lol](https://github.com/lucannez64/darling-lol).
+
+| Project | What I fixed | PRs |
+|---|---|---|
+| XLibre xserver | Log messages get a real `syslog()` priority | [#4023](https://github.com/X11Libre/xserver/pull/4023) merged |
+| XLibre xserver | Present: vblank aborts go to the screen that owns the CRTC | [#4229](https://github.com/X11Libre/xserver/pull/4229) merged; backports to 25.0, 25.1 and 25.2 ([#4244](https://github.com/X11Libre/xserver/pull/4244), [#4243](https://github.com/X11Libre/xserver/pull/4243), [#4242](https://github.com/X11Libre/xserver/pull/4242)) open |
+| XLibre xserver | Byte-swapped clients get correctly swapped `DevicePropertyNotify` events | [#4024](https://github.com/X11Libre/xserver/pull/4024) open |
+| darling | `exp10` and `exp10f` no longer call themselves forever | [#1093](https://github.com/VibeDarling/darling/pull/1093) merged; [#1250](https://github.com/VibeDarling/darling/pull/1250) sync merge |
+| darling-xnu | `os_unfair_lock` lock/unlock are no longer empty | [#62](https://github.com/VibeDarling/darling-xnu/pull/62) merged |
+| darling-Libsystem | After `fork()`, the child resets the kqueue layer before the app's handlers run | [#3](https://github.com/VibeDarling/darling-Libsystem/pull/3) merged |
+| darling-Libinfo | Each DNS query gets its own resolver state | [#1](https://github.com/VibeDarling/darling-Libinfo/pull/1) merged |
+| darling-lol | League client: sign-in and file-dialog crashes, region codes, per-host hardware IDs, display size, scroller style | [5 merged](https://github.com/lucannez64/darling-lol/pulls?q=is%3Apr+is%3Amerged+author%3Aztancrell) |
+| CachyOS scx-manager | Warn when `scx_tickless` is applied without `nohz_full` | [#32](https://github.com/CachyOS/scx-manager/pull/32) open |
+| CachyOS-PKGBUILDS | `scx-manager-git` builds with the stable Rust toolchain | [#2122](https://github.com/CachyOS/CachyOS-PKGBUILDS/pull/2122) open |
+| project-falcon | Installer detects the GPU and recommends an option | [#1](https://github.com/icywire/project-falcon/pull/1) open |
 
 ## Skills
 - **Wrote by hand:** ![AutoHotkey](https://img.shields.io/badge/AutoHotkey-green?logo=autohotkey&style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-blue?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00IDVsOCA3LTggN00xMyAxOWg4Ii8+PC9zdmc+&style=flat-square) ![Bash](https://img.shields.io/badge/Bash-grey?logo=gnubash&style=flat-square) ![CSS](https://img.shields.io/badge/CSS-orange?logo=css&style=flat-square) ![C++](https://img.shields.io/badge/C++-black?logo=cplusplus&style=flat-square) ![Python](https://img.shields.io/badge/Python-blue?logo=python&style=flat-square) ![C#](https://img.shields.io/badge/C%23-purple?logo=dotnet&style=flat-square) ![Java](https://img.shields.io/badge/Java-red?logo=openjdk&style=flat-square)
@@ -62,6 +80,9 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 - [**filterlists**](https://github.com/ztancrell/filterlists) `uBO filters` *by hand, AI-improved*: uBlock Origin filters that whitelist ads on DuckDuckGo, Startpage and Swisscows to support them.
 - [**youtube-minimal**](https://github.com/ztancrell/youtube-minimal) `uBO filters` *AI-assisted*: a uBlock Origin filter list that strips YouTube down to a minimal, lightweight page.
 
+### Game mods
+- [**FNV ENB Cleaner**](https://www.nexusmods.com/newvegas/mods/82106) `PowerShell` *by hand*: removes [enbseries](http://enbdev.com/download.html) files from a Fallout: New Vegas install. 🌟 3k unique downloads!
+
 ### Game decomps, rewrites & ports
 <sub>Private for now. Each needs your own copy of the game.</sub>
 - **MX vs ATV Reflex: Retuned** `C` *AI-assisted*: fan remaster patch for MX vs ATV Reflex (PC) that rewrites the game code in readable C, hooked in through `dinput8.dll`.
@@ -78,7 +99,6 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 <summary><b>Older projects</b></summary>
 
 ### Windows & gaming
-- [**FNV ENB Cleaner**](https://www.nexusmods.com/newvegas/mods/82106) `PowerShell` *by hand*: removes [enbseries](http://enbdev.com/download.html) files from a Fallout: New Vegas install. 🌟 3k unique downloads!
 - [**ModelM-WinKeyFix**](https://github.com/ztancrell/ModelM-WinKeyFix) `AutoHotkey` *by hand, AI-improved*: gives Model M keyboards a Windows key.
 - [**MinecraftAHK**](https://github.com/ztancrell/MinecraftAHK) `AutoHotkey` *by hand, AI-improved*: scripts for automating Minecraft.
 - [**SSLGearGrabber**](https://github.com/ztancrell/SSLGearGrabber) `AutoHotkey` *by hand, AI-improved*: automated gear collection for ShellShock Live.
