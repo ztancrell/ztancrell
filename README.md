@@ -110,9 +110,9 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 
 ## Recently active
 <!-- ACTIVE:START -->
-- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-11-30
-- [**homestead**](https://github.com/ztancrell/homestead): 2026-11-30
-- [**xserver**](https://github.com/ztancrell/xserver): 2026-11-30
+- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-01
+- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-01
+- [**xserver**](https://github.com/ztancrell/xserver): 2026-12-01
 - [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen): 2026-11-30
 - [**xf86-input-libinput**](https://github.com/ztancrell/xf86-input-libinput): 2026-11-30
 <!-- ACTIVE:END -->
