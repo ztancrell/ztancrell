@@ -11,19 +11,19 @@ I spend most of my time on Linux, tinkering with the parts most people never tou
 I use AI as a tool, not something I trust blindly. I decide what to build, then test what it produces and run it on my own machines until it holds up. If it fails my checks, it doesn't ship. That's how my recent upstream fixes got merged. Every project below is tagged *by hand*, *AI-assisted* or *by hand, AI-improved*, so you can see which is which.
 
 ## Highlights
-- **11 merged upstream PRs** in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
+- **15 merged upstream PRs** in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
 - **My own X11 desktop stack:** [homestead](https://github.com/ztancrell/homestead), my patched XLibre server, drivers, window manager and panel, built from source and running daily on Artix.
 - **[The 70-Watt Ceiling](https://ztancrell.github.io/mbp16-power-findings/):** why a 2019 16" MacBook Pro cuts power in games under Boot Camp, and what fixes it.
 - **[FNV ENB Cleaner](https://www.nexusmods.com/newvegas/mods/82106):** a PowerShell tool I wrote by hand, with 3k unique downloads.
 
 ## Upstream
-**11 merged PRs**, plus one sync merge, in [XLibre](https://github.com/X11Libre/xserver), [VibeDarling](https://github.com/VibeDarling) (an active fork of [Darling](https://github.com/darlinghq/darling)) and [darling-lol](https://github.com/lucannez64/darling-lol).
+**15 merged PRs**, plus one sync merge, in [XLibre](https://github.com/X11Libre/xserver), [VibeDarling](https://github.com/VibeDarling) (an active fork of [Darling](https://github.com/darlinghq/darling)) and [darling-lol](https://github.com/lucannez64/darling-lol).
 
 | Project | What I fixed | PRs |
 |---|---|---|
-| XLibre xserver | Log messages get a real `syslog()` priority | [#4023](https://github.com/X11Libre/xserver/pull/4023) merged |
-| XLibre xserver | Present: vblank aborts go to the screen that owns the CRTC | [#4229](https://github.com/X11Libre/xserver/pull/4229) merged; backports to 25.0, 25.1 and 25.2 ([#4244](https://github.com/X11Libre/xserver/pull/4244), [#4243](https://github.com/X11Libre/xserver/pull/4243), [#4242](https://github.com/X11Libre/xserver/pull/4242)) open |
-| XLibre xserver | Byte-swapped clients get correctly swapped `DevicePropertyNotify` events | [#4024](https://github.com/X11Libre/xserver/pull/4024) open |
+| XLibre xserver | Log messages get a real `syslog()` priority | [#4023](https://github.com/X11Libre/xserver/pull/4023) merged; backports to 25.0, 25.1 and 25.2 ([#4463](https://github.com/X11Libre/xserver/pull/4463), [#4465](https://github.com/X11Libre/xserver/pull/4465), [#4464](https://github.com/X11Libre/xserver/pull/4464)) open |
+| XLibre xserver | Present: vblank aborts go to the screen that owns the CRTC | [#4229](https://github.com/X11Libre/xserver/pull/4229) merged; backports to 25.0, 25.1 and 25.2 ([#4244](https://github.com/X11Libre/xserver/pull/4244), [#4243](https://github.com/X11Libre/xserver/pull/4243), [#4242](https://github.com/X11Libre/xserver/pull/4242)) merged |
+| XLibre xserver | Byte-swapped clients get correctly swapped `DevicePropertyNotify` events | [#4024](https://github.com/X11Libre/xserver/pull/4024) merged |
 | darling | `exp10` and `exp10f` no longer call themselves forever | [#1093](https://github.com/VibeDarling/darling/pull/1093) merged; [#1250](https://github.com/VibeDarling/darling/pull/1250) sync merge |
 | darling-xnu | `os_unfair_lock` lock/unlock are no longer empty | [#62](https://github.com/VibeDarling/darling-xnu/pull/62) merged |
 | darling-Libsystem | After `fork()`, the child resets the kqueue layer before the app's handlers run | [#3](https://github.com/VibeDarling/darling-Libsystem/pull/3) merged |
@@ -43,7 +43,7 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 
 ### Linux & desktop
 - [**homestead**](https://github.com/ztancrell/homestead) `Shell` *AI-assisted*: my patched X11 desktop stack, built from source and running daily on Artix Linux (OpenRC).
-  - [**xserver**](https://github.com/ztancrell/xserver) `C` *AI-assisted*: my fork of the [XLibre](https://github.com/X11Libre/xserver) X server. Merged upstream: [#4023](https://github.com/X11Libre/xserver/pull/4023), [#4229](https://github.com/X11Libre/xserver/pull/4229).
+  - [**xserver**](https://github.com/ztancrell/xserver) `C` *AI-assisted*: my fork of the [XLibre](https://github.com/X11Libre/xserver) X server. Merged upstream: [#4023](https://github.com/X11Libre/xserver/pull/4023), [#4024](https://github.com/X11Libre/xserver/pull/4024), [#4229](https://github.com/X11Libre/xserver/pull/4229).
     - [**xf86-input-libinput**](https://github.com/ztancrell/xf86-input-libinput) `C` *AI-assisted*: its libinput input driver.
     - [**xf86-video-amdgpu**](https://github.com/ztancrell/xf86-video-amdgpu) `C` *AI-assisted*: its AMDGPU video driver.
   - [**openbox-patchwork**](https://github.com/ztancrell/openbox-patchwork) `C` *AI-assisted*: an Openbox fork focused on stability, compatibility and hardening.
