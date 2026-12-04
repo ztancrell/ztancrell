@@ -110,11 +110,11 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 
 ## Recently active
 <!-- ACTIVE:START -->
-- [**xserver**](https://github.com/ztancrell/xserver): 2026-12-03
-- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-03
-- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-03
-- [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen): 2026-11-30
-- [**xf86-input-libinput**](https://github.com/ztancrell/xf86-input-libinput): 2026-11-30
+- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-04
+- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-04
+- [**xserver**](https://github.com/ztancrell/xserver): 2026-12-04
+- [**synergy-tools**](https://github.com/ztancrell/synergy-tools): 2026-12-04
+- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-04
 <!-- ACTIVE:END -->
 
 ## Contact
