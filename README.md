@@ -110,9 +110,9 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 
 ## Recently active
 <!-- ACTIVE:START -->
+- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-05
 - [**darling-lol**](https://github.com/ztancrell/darling-lol): 2026-12-05
 - [**darling**](https://github.com/ztancrell/darling): 2026-12-05
-- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-05
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-04
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-12-04
 <!-- ACTIVE:END -->
