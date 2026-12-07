@@ -39,7 +39,7 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 
 ### Linux & desktop
 - [**homestead**](https://github.com/ztancrell/homestead) `Shell` *AI-assisted*: my patched X11 desktop stack, built from source and running daily on Artix Linux (OpenRC).
-  - [**xserver**](https://github.com/ztancrell/xserver) `C` *AI-assisted*: my fork of the [XLibre](https://github.com/X11Libre/xserver) X server. Merged upstream: [#4023](https://github.com/X11Libre/xserver/pull/4023), [#4024](https://github.com/X11Libre/xserver/pull/4024), [#4229](https://github.com/X11Libre/xserver/pull/4229).
+  - [**xserver**](https://github.com/ztancrell/xserver) `C` *AI-assisted*: my fork of the [XLibre](https://github.com/X11Libre/xserver) X server. Merged upstream: [#4023](https://github.com/X11Libre/xserver/pull/4023), [#4024](https://github.com/X11Libre/xserver/pull/4024), [#4229](https://github.com/X11Libre/xserver/pull/4229), plus its backports [#4242](https://github.com/X11Libre/xserver/pull/4242), [#4243](https://github.com/X11Libre/xserver/pull/4243), [#4244](https://github.com/X11Libre/xserver/pull/4244).
     - [**xf86-input-libinput**](https://github.com/ztancrell/xf86-input-libinput) `C` *AI-assisted*: its libinput input driver.
     - [**xf86-video-amdgpu**](https://github.com/ztancrell/xf86-video-amdgpu) `C` *AI-assisted*: its AMDGPU video driver.
   - [**openbox-patchwork**](https://github.com/ztancrell/openbox-patchwork) `C` *AI-assisted*: an Openbox fork focused on stability, compatibility and hardening.
@@ -47,7 +47,7 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
   - [**tint2**](https://github.com/ztancrell/tint2) `C` *AI-assisted*: my spin of the [tint2](https://gitlab.com/o9000/tint2) panel.
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix) `Shell` *AI-assisted*: my own Artix (OpenRC) setup: a local pacman repo with CachyOS gaming improvements, OpenRC scripts and my homestead X stack.
 - [**scx-manager**](https://github.com/ztancrell/scx-manager) `C++/CMake` *AI-assisted*: my fork of [CachyOS's scx-manager](https://github.com/CachyOS/scx-manager), a GUI for managing sched-ext CPU schedulers. Open upstream: [#32](https://github.com/CachyOS/scx-manager/pull/32).
-- **dotfiles** `Shell` *AI-assisted*: my dotfiles.
+- **dotfiles** `Shell` *AI-assisted*: my dotfiles. Private for now.
 - [**DNS-TLS Relay**](https://github.com/ztancrell/dns-tls-relay) `Python/Bash` *AI-assisted*: a fork of [DOWRIGHTTV's DNS-TLS Relay](https://github.com/DOWRIGHTTV/dns-tls-relay) that adds color output and a setup script.
 - [**dns-tls-relay-assistant**](https://github.com/ztancrell/dns-tls-relay-assistant) `Shell` *by hand, AI-improved*: a script that makes DOWRIGHTTV's DNS-TLS Relay (a privacy proxy) easy to set up and run.
 
@@ -55,7 +55,7 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 - [**synergy-tools**](https://github.com/ztancrell/synergy-tools) `Rust` *AI-assisted*: adds what [Synergy 3](https://symless.com/synergy) lacks: streams audio from one PC to another and sends files between them. Pairing is a one-time 8-digit code, and traffic is encrypted.
 - [**gamebooster-rs**](https://github.com/ztancrell/gamebooster-rs) `Rust/C` *AI-assisted*: a small Windows game booster for Battlefield 6 under Boot Camp. `boost` applies well-known tweaks, `restore` undoes them, and each tweak is explained so you can try it by hand.
 - [**The 70-Watt Ceiling**](https://ztancrell.github.io/mbp16-power-findings/) `HTML` *AI-assisted*: findings on why a 2019 16" MacBook Pro under Boot Camp cuts CPU and GPU power a few minutes into a game, and what fixes it. [Source](https://github.com/ztancrell/mbp16-power-findings).
-- [**project-falcon**](https://github.com/ztancrell/project-falcon) `Python` *AI-assisted*: my fork of [icywire/project-falcon](https://github.com/icywire/project-falcon), up-to-date AMD Radeon drivers for Macs.
+- [**project-falcon**](https://github.com/ztancrell/project-falcon) `Python` *AI-assisted*: my fork of [icywire/project-falcon](https://github.com/icywire/project-falcon), up-to-date AMD Radeon drivers for Macs. Open upstream: [#1](https://github.com/icywire/project-falcon/pull/1).
 
 ### macOS on Linux (Darling)
 - [**darling**](https://github.com/ztancrell/darling) `C/Objective-C` *AI-assisted*: my fork of [VibeDarling](https://github.com/VibeDarling)'s Darwin/macOS emulation layer. Merged upstream: [#1093](https://github.com/VibeDarling/darling/pull/1093), [#1250](https://github.com/VibeDarling/darling/pull/1250) (a sync merge from darlinghq/darling).

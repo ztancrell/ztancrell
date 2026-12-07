@@ -19,7 +19,7 @@ OWNER = "ztancrell"
 MAX_REMOVALS = 3
 ACTIVE_SKIP = {"dotfiles", OWNER}
 # Public forks kept off the profile until they carry my own work (lowercase names).
-HIDDEN = {"capod", "cachyos-pkgbuilds", "scx-manager",
+HIDDEN = {"capod", "cachyos-pkgbuilds",
           "darlingserver", "darling-foundation", "darling-corefoundation", "darling-cocotron",
           "darling-cfnetwork", "darling-security", "darling-configd", "darling-iokitd",
           "darling-iokituser", "darling-libxpc", "darling-libkqueue", "darling-compiler-rt",
