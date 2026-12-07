@@ -2,9 +2,9 @@
 
 # Zach Tancrell
 
-I spend most of my time on Linux, tinkering with the parts most people never touch: X servers, window managers and Darling (macOS apps on Linux). I also do reverse engineering, including fan decompilations that rewrite old PC games in readable C and C++.
+Mostly Linux stuff. I run my own patched X server and window manager on Artix, and I hack on Darling so macOS apps run on Linux. I also reverse engineer old PC games and rewrite their code in C and C++.
 
-I use AI as a tool, not something I trust blindly. I decide what to build, then test what it produces and run it on my own machines until it holds up. If it fails my checks, it doesn't ship. That's how my recent upstream fixes got merged. Every project below is tagged *by hand*, *AI-assisted* or *by hand, AI-improved*, so you can see which is which.
+A lot of my newer code is written with AI. I decide what gets built and test it on my own machines before anything goes upstream. Each project below is tagged *by hand*, *AI-assisted* or *by hand, AI-improved*.
 
 ## Highlights
 - **15 merged upstream PRs** in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
