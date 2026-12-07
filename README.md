@@ -1,8 +1,8 @@
 ![Banner](imgs/channels4_banner.jpg)
 
-Mostly Linux stuff. I run my own patched X server and window manager on Artix, and I hack on Darling so macOS apps run on Linux. I also reverse engineer old PC games and rewrite their code in C and C++.
+Mostly Linux stuff. I like Openbox and a minimal desktop, so I stayed on X11 instead of moving to Wayland. Then I figured I could use AI to find bugs and security flaws in XLibre, Openbox and the rest of my stack, and patch them myself. Projects that accept AI-assisted patches get the fix. The rest get a report once I've confirmed the flaw.
 
-A lot of my newer code is written with AI. I decide what gets built and test it on my own machines before anything goes upstream. Each project below is tagged *by hand*, *AI-assisted* or *by hand, AI-improved*.
+I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC games into readable C and C++. Each project below is tagged *by hand*, *AI-assisted* or *by hand, AI-improved*.
 
 ## Highlights
 - **15 merged upstream PRs** in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
