@@ -70,6 +70,7 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 
 ### Reverse engineering
 - [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs) `Java` *AI-assisted*: replacing [Ghidra](https://github.com/NationalSecurityAgency/ghidra)'s Java codebase with Rust, piece by piece, as a headless reverse engineering tool. Early days: most of the code is still upstream Java.
+- **optiplex-760-firmware** `ASL` *AI-assisted*: reverse engineering notes on the Dell OptiPlex 760 (2008) BIOS: what modern Linux supports on it, why its fans are invisible to Linux, and what the BIOS hides. Private, since the dumps are Dell's code.
 
 ### Security
 <sub>Private for now.</sub>
@@ -88,6 +89,8 @@ I use AI as a tool, not something I trust blindly. I decide what to build, then 
 - **MX vs ATV Reflex: Retuned** `C` *AI-assisted*: fan remaster patch for MX vs ATV Reflex (PC) that rewrites the game code in readable C, hooked in through `dinput8.dll`.
 - **Mercenaries 2: Rearmed** `C++` *AI-assisted*: fan decompilation of Mercenaries 2: World in Flames (PC), rewritten in readable C++ and loaded as a mod runtime plugin.
 - **vkMercs: Mercenaries 1 Reimagined** `C++` *AI-assisted*: unofficial PC port of the Xbox/PS2-only Mercenaries: Playground of Destruction, with a new Vulkan renderer and expanded sandbox.
+- **maxpayne-port** `C++` *AI-assisted*: native reimplementation of Max Payne (2001) for Linux and Windows, loading the data from your own install.
+- **hatred-decomp** `C++` *AI-assisted*: Hatred's game code, recovered from the native Linux build and rewritten as readable C++. The aim is OpenHatred, a Godot port running on your own copy's assets.
 - **true-fp-hatred** `C++` *AI-assisted*: unofficial first-person mod for Hatred (native Linux, UE4), loaded with `LD_PRELOAD`. Puts the camera at the hero's eyes; F6 switches back to top-down.
 
 <!-- NEW:START -->
