@@ -1,7 +1,5 @@
 ![Banner](imgs/channels4_banner.jpg)
 
-# Zach Tancrell
-
 Mostly Linux stuff. I run my own patched X server and window manager on Artix, and I hack on Darling so macOS apps run on Linux. I also reverse engineer old PC games and rewrite their code in C and C++.
 
 A lot of my newer code is written with AI. I decide what gets built and test it on my own machines before anything goes upstream. Each project below is tagged *by hand*, *AI-assisted* or *by hand, AI-improved*.
