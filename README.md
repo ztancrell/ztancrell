@@ -88,6 +88,8 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 - **true-fp-hatred** `C++` *AI-assisted*: unofficial first-person mod for Hatred (native Linux, UE4), loaded with `LD_PRELOAD`. Puts the camera at the hero's eyes; F6 switches back to top-down.
 
 <!-- NEW:START -->
+### New
+- [**proton-ge-custom**](https://github.com/ztancrell/proton-ge-custom) `C++`: Compatibility tool for Steam Play based on Wine and additional components
 <!-- NEW:END -->
 
 <details>
@@ -108,10 +110,10 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 ## Recently active
 <!-- ACTIVE:START -->
 - [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-07
+- [**xserver**](https://github.com/ztancrell/xserver): 2026-12-07
+- [**proton-ge-custom**](https://github.com/ztancrell/proton-ge-custom): 2026-12-07
 - [**darling-lol**](https://github.com/ztancrell/darling-lol): 2026-12-05
 - [**darling**](https://github.com/ztancrell/darling): 2026-12-05
-- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-04
-- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-04
 <!-- ACTIVE:END -->
 
 ## Contact
