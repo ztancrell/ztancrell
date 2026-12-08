@@ -109,7 +109,7 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 
 ## Recently active
 <!-- ACTIVE:START -->
-- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-07
+- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-08
 - [**xserver**](https://github.com/ztancrell/xserver): 2026-12-07
 - [**proton-ge-custom**](https://github.com/ztancrell/proton-ge-custom): 2026-12-07
 - [**darling-lol**](https://github.com/ztancrell/darling-lol): 2026-12-05
