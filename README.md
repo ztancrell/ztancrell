@@ -109,8 +109,8 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 
 ## Recently active
 <!-- ACTIVE:START -->
-- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-10
-- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-10
+- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-11
+- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-11
 - [**openbox-patchwork**](https://github.com/ztancrell/openbox-patchwork): 2026-12-10
 - [**fastcompmgr**](https://github.com/ztancrell/fastcompmgr): 2026-12-10
 - [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-09
