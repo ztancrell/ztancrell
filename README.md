@@ -89,6 +89,7 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 
 <!-- NEW:START -->
 ### New
+- [**MS2Godot**](https://github.com/ztancrell/MS2Godot) `C#`: Godot 4 / C# client for MapleStory 2 private servers. Bring your own game data; parity target is the restored MS2Recomp client.
 - [**proton-ge-custom**](https://github.com/ztancrell/proton-ge-custom) `C++`: Compatibility tool for Steam Play based on Wine and additional components
 <!-- NEW:END -->
 
@@ -109,11 +110,11 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 
 ## Recently active
 <!-- ACTIVE:START -->
+- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-12
+- [**tint2**](https://github.com/ztancrell/tint2): 2026-12-12
+- [**MS2Godot**](https://github.com/ztancrell/MS2Godot): 2026-12-12
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-11
-- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-11
 - [**openbox-patchwork**](https://github.com/ztancrell/openbox-patchwork): 2026-12-10
-- [**fastcompmgr**](https://github.com/ztancrell/fastcompmgr): 2026-12-10
-- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-09
 <!-- ACTIVE:END -->
 
 ## Contact
