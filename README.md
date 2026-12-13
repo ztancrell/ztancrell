@@ -110,11 +110,11 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 
 ## Recently active
 <!-- ACTIVE:START -->
+- [**MS2Godot**](https://github.com/ztancrell/MS2Godot): 2026-12-13
+- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-12
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-12-12
-- [**tint2**](https://github.com/ztancrell/tint2): 2026-12-12
-- [**MS2Godot**](https://github.com/ztancrell/MS2Godot): 2026-12-12
-- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-11
-- [**openbox-patchwork**](https://github.com/ztancrell/openbox-patchwork): 2026-12-10
+- [**fastcompmgr**](https://github.com/ztancrell/fastcompmgr): 2026-12-12
+- [**openbox-patchwork**](https://github.com/ztancrell/openbox-patchwork): 2026-12-12
 <!-- ACTIVE:END -->
 
 ## Contact
