@@ -113,11 +113,11 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 
 ## Recently active
 <!-- ACTIVE:START -->
-- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-14
-- [**MS2Godot**](https://github.com/ztancrell/MS2Godot): 2026-12-14
-- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-13
-- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-13
-- [**Maple2**](https://github.com/ztancrell/Maple2): 2026-12-13
+- [**project-falcon**](https://github.com/ztancrell/project-falcon): 2026-12-15
+- [**xserver**](https://github.com/ztancrell/xserver): 2026-12-15
+- [**darling**](https://github.com/ztancrell/darling): 2026-12-15
+- [**darling-Libinfo**](https://github.com/ztancrell/darling-Libinfo): 2026-12-15
+- [**darling-Libsystem**](https://github.com/ztancrell/darling-Libsystem): 2026-12-15
 <!-- ACTIVE:END -->
 
 ## Contact
