@@ -5,17 +5,17 @@ Mostly Linux stuff. I like Openbox and a minimal desktop, so I stayed on X11 ins
 I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC games into readable C and C++. Each project below is tagged *by hand*, *AI-assisted* or *by hand, AI-improved* (entries under New are not tagged yet).
 
 ## Highlights
-- **15 merged upstream PRs** in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
+- **18 merged upstream PRs** in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
 - **My own X11 desktop stack:** [homestead](https://github.com/ztancrell/homestead), my patched XLibre server, drivers, window manager and panel, built from source and running daily on Artix.
 - **[The 70-Watt Ceiling](https://ztancrell.github.io/mbp16-power-findings/):** why a 2019 16" MacBook Pro cuts power in games under Boot Camp, and what fixes it.
 - **[FNV ENB Cleaner](https://www.nexusmods.com/newvegas/mods/82106):** a PowerShell tool I wrote by hand, with 3k unique downloads.
 
 ## Upstream
-**15 merged PRs**, plus one sync merge, in [XLibre](https://github.com/X11Libre/xserver), [VibeDarling](https://github.com/VibeDarling) (an active fork of [Darling](https://github.com/darlinghq/darling)) and [darling-lol](https://github.com/lucannez64/darling-lol).
+**18 merged PRs**, plus one sync merge, in [XLibre](https://github.com/X11Libre/xserver), [VibeDarling](https://github.com/VibeDarling) (an active fork of [Darling](https://github.com/darlinghq/darling)) and [darling-lol](https://github.com/lucannez64/darling-lol).
 
 | Project | What I fixed | PRs |
 |---|---|---|
-| XLibre xserver | Log messages get a real `syslog()` priority | [#4023](https://github.com/X11Libre/xserver/pull/4023) merged; backports to 25.0, 25.1 and 25.2 ([#4463](https://github.com/X11Libre/xserver/pull/4463), [#4465](https://github.com/X11Libre/xserver/pull/4465), [#4464](https://github.com/X11Libre/xserver/pull/4464)) open |
+| XLibre xserver | Log messages get a real `syslog()` priority | [#4023](https://github.com/X11Libre/xserver/pull/4023) merged; backports to 25.0, 25.1 and 25.2 ([#4463](https://github.com/X11Libre/xserver/pull/4463), [#4465](https://github.com/X11Libre/xserver/pull/4465), [#4464](https://github.com/X11Libre/xserver/pull/4464)) merged |
 | XLibre xserver | Present: vblank aborts go to the screen that owns the CRTC | [#4229](https://github.com/X11Libre/xserver/pull/4229) merged; backports to 25.0, 25.1 and 25.2 ([#4244](https://github.com/X11Libre/xserver/pull/4244), [#4243](https://github.com/X11Libre/xserver/pull/4243), [#4242](https://github.com/X11Libre/xserver/pull/4242)) merged |
 | XLibre xserver | Byte-swapped clients get correctly swapped `DevicePropertyNotify` events | [#4024](https://github.com/X11Libre/xserver/pull/4024) merged |
 | darling | `exp10` and `exp10f` no longer call themselves forever | [#1093](https://github.com/VibeDarling/darling/pull/1093) merged; [#1250](https://github.com/VibeDarling/darling/pull/1250) sync merge |
@@ -26,6 +26,8 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 | CachyOS scx-manager | Warn when `scx_tickless` is applied without `nohz_full` | [#32](https://github.com/CachyOS/scx-manager/pull/32) open |
 | CachyOS-PKGBUILDS | `scx-manager-git` builds with the stable Rust toolchain | [#2122](https://github.com/CachyOS/CachyOS-PKGBUILDS/pull/2122) open |
 | project-falcon | Installer detects the GPU and recommends an option | [#1](https://github.com/icywire/project-falcon/pull/1) open |
+| MS2Godot | Shimmer: the near test reads the watcher's own transform | [#117](https://github.com/riyukuro/MS2Godot/pull/117) merged |
+| Maple2 | Walking NPCs no longer play their walk animation at movement speed | [#700](https://github.com/MS2Community/Maple2/pull/700) open |
 
 ## Skills
 - **Wrote by hand:** ![AutoHotkey](https://img.shields.io/badge/AutoHotkey-green?logo=autohotkey&style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-blue?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00IDVsOCA3LTggN00xMyAxOWg4Ii8+PC9zdmc+&style=flat-square) ![Bash](https://img.shields.io/badge/Bash-grey?logo=gnubash&style=flat-square) ![CSS](https://img.shields.io/badge/CSS-orange?logo=css&style=flat-square) ![C++](https://img.shields.io/badge/C++-black?logo=cplusplus&style=flat-square) ![Python](https://img.shields.io/badge/Python-blue?logo=python&style=flat-square) ![C#](https://img.shields.io/badge/C%23-purple?logo=dotnet&style=flat-square) ![Java](https://img.shields.io/badge/Java-red?logo=openjdk&style=flat-square)
