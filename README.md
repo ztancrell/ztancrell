@@ -50,7 +50,6 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
   - [**tint2**](https://github.com/ztancrell/tint2) `C` *AI-assisted*: my spin of the [tint2](https://gitlab.com/o9000/tint2) panel.
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix) `Shell` *AI-assisted*: my own Artix (OpenRC) setup: a local pacman repo with CachyOS gaming improvements, OpenRC scripts and my homestead X stack.
 - [**scx-manager**](https://github.com/ztancrell/scx-manager) `C++/CMake` *AI-assisted*: my fork of [CachyOS's scx-manager](https://github.com/CachyOS/scx-manager), a GUI for managing sched-ext CPU schedulers (see [Upstream](#upstream)).
-- [**proton-ge-custom**](https://github.com/ztancrell/proton-ge-custom) `C++`: my fork of [GloriousEggroll/proton-ge-custom](https://github.com/GloriousEggroll/proton-ge-custom), no changes of mine yet.
 - **dotfiles** `Shell` *AI-assisted*: my dotfiles. Private for now.
 - [**DNS-TLS Relay**](https://github.com/ztancrell/dns-tls-relay) `Python/Bash` *AI-assisted*: a fork of [DOWRIGHTTV's DNS-TLS Relay](https://github.com/DOWRIGHTTV/dns-tls-relay) that adds color output and a setup script.
 - [**dns-tls-relay-assistant**](https://github.com/ztancrell/dns-tls-relay-assistant) `Shell` *by hand, AI-improved*: a script that makes DOWRIGHTTV's DNS-TLS Relay (a privacy proxy) easy to set up and run.
