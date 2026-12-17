@@ -97,6 +97,8 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 - [**Maple2**](https://github.com/ztancrell/Maple2) `C#` *AI-assisted*: my fork of [MS2Community/Maple2](https://github.com/MS2Community/Maple2): a server emulator for MapleStory 2.
 
 <!-- NEW:START -->
+### New
+- [**vodka**](https://github.com/ztancrell/vodka) `HLSL`: my fork of [skuza-oss/vodka](https://github.com/skuza-oss/vodka): VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 <!-- NEW:END -->
 
 ### Windows & gaming
@@ -114,10 +116,10 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 ## Recently active
 <!-- ACTIVE:START -->
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-17
+- [**vodka**](https://github.com/ztancrell/vodka): 2026-12-17
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-12-16
 - [**project-falcon**](https://github.com/ztancrell/project-falcon): 2026-12-15
 - [**xserver**](https://github.com/ztancrell/xserver): 2026-12-15
-- [**darling**](https://github.com/ztancrell/darling): 2026-12-15
 <!-- ACTIVE:END -->
 
 ## Contact
