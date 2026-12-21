@@ -115,11 +115,11 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 
 ## Recently active
 <!-- ACTIVE:START -->
+- [**xf86-input-libinput**](https://github.com/ztancrell/xf86-input-libinput): 2026-12-21
 - [**MS2Godot**](https://github.com/ztancrell/MS2Godot): 2026-12-21
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-12-21
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-20
 - [**vodka**](https://github.com/ztancrell/vodka): 2026-12-20
-- [**project-falcon**](https://github.com/ztancrell/project-falcon): 2026-12-15
 <!-- ACTIVE:END -->
 
 ## Contact
