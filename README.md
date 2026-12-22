@@ -97,8 +97,6 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 - [**Maple2**](https://github.com/ztancrell/Maple2) `C#` *AI-assisted*: my fork of [MS2Community/Maple2](https://github.com/MS2Community/Maple2): a server emulator for MapleStory 2.
 
 <!-- NEW:START -->
-### New
-- [**vodka**](https://github.com/ztancrell/vodka) `HLSL`: my fork of [skuza-oss/vodka](https://github.com/skuza-oss/vodka): VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 <!-- NEW:END -->
 
 ### Windows & gaming
@@ -115,11 +113,11 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 
 ## Recently active
 <!-- ACTIVE:START -->
-- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-22
-- [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen): 2026-12-22
-- [**xf86-input-libinput**](https://github.com/ztancrell/xf86-input-libinput): 2026-12-21
-- [**MS2Godot**](https://github.com/ztancrell/MS2Godot): 2026-12-21
-- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-21
+- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-22
+- [**xf86-input-libinput**](https://github.com/ztancrell/xf86-input-libinput): 2026-12-22
+- [**fastcompmgr**](https://github.com/ztancrell/fastcompmgr): 2026-12-22
+- [**xserver**](https://github.com/ztancrell/xserver): 2026-12-22
+- [**tint2**](https://github.com/ztancrell/tint2): 2026-12-22
 <!-- ACTIVE:END -->
 
 ## Contact
