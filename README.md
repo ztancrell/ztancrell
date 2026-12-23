@@ -118,11 +118,11 @@ Each project below has a tag (entries under New are not tagged yet):
 
 ## Recently active
 <!-- ACTIVE:START -->
-- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-22
-- [**xf86-input-libinput**](https://github.com/ztancrell/xf86-input-libinput): 2026-12-22
-- [**fastcompmgr**](https://github.com/ztancrell/fastcompmgr): 2026-12-22
-- [**xserver**](https://github.com/ztancrell/xserver): 2026-12-22
-- [**tint2**](https://github.com/ztancrell/tint2): 2026-12-22
+- [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen): 2026-12-23
+- [**gamebooster-rs**](https://github.com/ztancrell/gamebooster-rs): 2026-12-23
+- [**SSLGearGrabber**](https://github.com/ztancrell/SSLGearGrabber): 2026-12-23
+- [**NoAfkGTA**](https://github.com/ztancrell/NoAfkGTA): 2026-12-23
+- [**MinecraftAHK**](https://github.com/ztancrell/MinecraftAHK): 2026-12-23
 <!-- ACTIVE:END -->
 
 ## Contact
