@@ -114,11 +114,11 @@ Each project below has a tag (entries under New are not tagged yet):
 
 ## Recently active
 <!-- ACTIVE:START -->
+- [**xserver**](https://github.com/ztancrell/xserver): 2026-12-23
+- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-23
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-12-23
 - [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen): 2026-12-23
 - [**gamebooster-rs**](https://github.com/ztancrell/gamebooster-rs): 2026-12-23
-- [**SSLGearGrabber**](https://github.com/ztancrell/SSLGearGrabber): 2026-12-23
-- [**NoAfkGTA**](https://github.com/ztancrell/NoAfkGTA): 2026-12-23
 <!-- ACTIVE:END -->
 
 ## Contact
