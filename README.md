@@ -2,7 +2,12 @@
 
 Mostly Linux stuff. I like Openbox and a minimal desktop, so I stayed on X11 instead of moving to Wayland. Then I figured I could use AI to find bugs and security flaws in XLibre, Openbox and the rest of my stack, and patch them myself. Projects that accept AI-assisted patches get the fix. The rest get a report once I've confirmed the flaw.
 
-I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC games into readable C and C++. Each project below is tagged *by hand*, *AI-assisted* or *by hand, AI-improved* (entries under New are not tagged yet).
+I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC games into readable C and C++.
+
+Each project below has a tag (entries under New are not tagged yet):
+- *By hand*: I wrote it myself.
+- *AI-assisted*: I direct, test and ship; AI helps with the work.
+- *By hand, AI-improved*: I wrote it by hand, then used AI to improve it.
 
 ## Highlights
 - **18 merged upstream PRs** in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
