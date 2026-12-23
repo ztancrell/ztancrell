@@ -25,7 +25,7 @@ I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC g
 | darling-lol | League client: sign-in and file-dialog crashes, region codes, per-host hardware IDs, display size, scroller style | [5 merged](https://github.com/lucannez64/darling-lol/pulls?q=is%3Apr+is%3Amerged+author%3Aztancrell) |
 | CachyOS scx-manager | Warn when `scx_tickless` is applied without `nohz_full` | [#32](https://github.com/CachyOS/scx-manager/pull/32) open |
 | CachyOS-PKGBUILDS | `scx-manager-git` builds with the stable Rust toolchain | [#2122](https://github.com/CachyOS/CachyOS-PKGBUILDS/pull/2122) open |
-| project-falcon | Installer detects the GPU and recommends an option | [#1](https://github.com/icywire/project-falcon/pull/1) open |
+| project-falcon | Installer detects the GPU and recommends an option | [#1](https://github.com/icywire/project-falcon/pull/1) closed |
 | MS2Godot | Shimmer: the near test reads the watcher's own transform | [#117](https://github.com/riyukuro/MS2Godot/pull/117) merged |
 | Maple2 | Walking NPCs no longer play their walk animation at movement speed | [#700](https://github.com/MS2Community/Maple2/pull/700) open |
 
