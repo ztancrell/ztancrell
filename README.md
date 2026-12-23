@@ -2,7 +2,7 @@
 
 Mostly Linux stuff. I like Openbox and a minimal desktop, so I stayed on X11 instead of moving to Wayland. Then I figured I could use AI to find bugs and security flaws in XLibre, Openbox and the rest of my stack, and patch them myself. Projects that accept AI-assisted patches get the fix. The rest get a report once I've confirmed the flaw.
 
-I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC games into readable C and C++.
+I also hack on Darling so macOS apps run on Linux, and reverse engineer old PC games into readable C++.
 
 Each project below has a tag (entries under New are not tagged yet):
 - *By hand*: I wrote it myself.
@@ -10,13 +10,13 @@ Each project below has a tag (entries under New are not tagged yet):
 - *By hand, AI-improved*: I wrote it by hand, then used AI to improve it.
 
 ## Highlights
-- **18 merged upstream PRs** in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
+- **19 merged upstream PRs**, mostly in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
 - **My own X11 desktop stack:** [homestead](https://github.com/ztancrell/homestead), my patched XLibre server, drivers, window manager and panel, built from source and running daily on Artix.
 - **[The 70-Watt Ceiling](https://ztancrell.github.io/mbp16-power-findings/):** why a 2019 16" MacBook Pro cuts power in games under Boot Camp, and what fixes it.
 - **[FNV ENB Cleaner](https://www.nexusmods.com/newvegas/mods/82106):** a PowerShell tool I wrote by hand, with 3k unique downloads.
 
 ## Upstream
-**18 merged PRs**, plus one sync merge, in [XLibre](https://github.com/X11Libre/xserver), [VibeDarling](https://github.com/VibeDarling) (an active fork of [Darling](https://github.com/darlinghq/darling)) and [darling-lol](https://github.com/lucannez64/darling-lol).
+**19 merged PRs**, plus one sync merge, in [XLibre](https://github.com/X11Libre/xserver), [VibeDarling](https://github.com/VibeDarling) (an active fork of [Darling](https://github.com/darlinghq/darling)), [darling-lol](https://github.com/lucannez64/darling-lol) and [MS2Godot](https://github.com/riyukuro/MS2Godot).
 
 | Project | What I fixed | PRs |
 |---|---|---|
@@ -30,7 +30,6 @@ Each project below has a tag (entries under New are not tagged yet):
 | darling-lol | League client: sign-in and file-dialog crashes, region codes, per-host hardware IDs, display size, scroller style | [5 merged](https://github.com/lucannez64/darling-lol/pulls?q=is%3Apr+is%3Amerged+author%3Aztancrell) |
 | CachyOS scx-manager | Warn when `scx_tickless` is applied without `nohz_full` | [#32](https://github.com/CachyOS/scx-manager/pull/32) open |
 | CachyOS-PKGBUILDS | `scx-manager-git` builds with the stable Rust toolchain | [#2122](https://github.com/CachyOS/CachyOS-PKGBUILDS/pull/2122) open |
-| project-falcon | Installer detects the GPU and recommends an option | [#1](https://github.com/icywire/project-falcon/pull/1) closed |
 | MS2Godot | Shimmer: the near test reads the watcher's own transform | [#117](https://github.com/riyukuro/MS2Godot/pull/117) merged |
 | Maple2 | Walking NPCs no longer play their walk animation at movement speed | [#700](https://github.com/MS2Community/Maple2/pull/700) open |
 
@@ -38,7 +37,6 @@ Each project below has a tag (entries under New are not tagged yet):
 - **Wrote by hand:** ![AutoHotkey](https://img.shields.io/badge/AutoHotkey-green?logo=autohotkey&style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-blue?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00IDVsOCA3LTggN00xMyAxOWg4Ii8+PC9zdmc+&style=flat-square) ![Bash](https://img.shields.io/badge/Bash-grey?logo=gnubash&style=flat-square) ![CSS](https://img.shields.io/badge/CSS-orange?logo=css&style=flat-square) ![C++](https://img.shields.io/badge/C++-black?logo=cplusplus&style=flat-square) ![Python](https://img.shields.io/badge/Python-blue?logo=python&style=flat-square) ![C#](https://img.shields.io/badge/C%23-purple?logo=dotnet&style=flat-square) ![Java](https://img.shields.io/badge/Java-red?logo=openjdk&style=flat-square)
 - **Worked in with AI (I direct, test and ship):** ![C](https://img.shields.io/badge/C-grey?logo=c&style=flat-square) ![Rust](https://img.shields.io/badge/Rust-black?logo=rust&style=flat-square) ![Objective-C](https://img.shields.io/badge/Objective--C-blue?logo=apple&style=flat-square) ![Java](https://img.shields.io/badge/Java-red?logo=openjdk&style=flat-square) ![Perl](https://img.shields.io/badge/Perl-blue?logo=perl&style=flat-square) ![Lua](https://img.shields.io/badge/Lua-darkblue?logo=lua&style=flat-square)
 - **Tools:** ![Linux](https://img.shields.io/badge/Linux-orange?logo=linux&style=flat-square) ![Windows](https://img.shields.io/badge/Windows-blue?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDBoMTF2MTFIMHpNMTMgMGgxMXYxMUgxM3pNMCAxM2gxMXYxMUgwek0xMyAxM2gxMXYxMUgxM3oiLz48L3N2Zz4=&style=flat-square) ![macOS](https://img.shields.io/badge/macOS-black?logo=apple&style=flat-square) ![Git](https://img.shields.io/badge/Git-red?logo=git&style=flat-square) ![X11](https://img.shields.io/badge/X11-grey?logo=xdotorg&style=flat-square) ![AI-assisted](https://img.shields.io/badge/AI--assisted-blueviolet?style=flat-square)
-
 
 <details>
 <summary><b>All projects</b></summary>
@@ -63,7 +61,7 @@ Each project below has a tag (entries under New are not tagged yet):
 - [**synergy-tools**](https://github.com/ztancrell/synergy-tools) `Rust` *AI-assisted*: adds what [Synergy 3](https://symless.com/synergy) lacks: streams audio from one PC to another and sends files between them. Pairing is a one-time 8-digit code, and traffic is encrypted.
 - [**gamebooster-rs**](https://github.com/ztancrell/gamebooster-rs) `Rust/C` *AI-assisted*: a small Windows game booster for Battlefield 6 under Boot Camp. `boost` applies well-known tweaks, `restore` undoes them, and each tweak is explained so you can try it by hand.
 - [**The 70-Watt Ceiling**](https://ztancrell.github.io/mbp16-power-findings/) `HTML` *AI-assisted*: findings on why a 2019 16" MacBook Pro under Boot Camp cuts CPU and GPU power a few minutes into a game, and what fixes it. [Source](https://github.com/ztancrell/mbp16-power-findings).
-- [**project-falcon**](https://github.com/ztancrell/project-falcon) `Python` *AI-assisted*: my fork of [icywire/project-falcon](https://github.com/icywire/project-falcon), up-to-date AMD Radeon drivers for Macs (see [Upstream](#upstream)).
+- [**project-falcon**](https://github.com/ztancrell/project-falcon) `Python` *AI-assisted*: my fork of [icywire/project-falcon](https://github.com/icywire/project-falcon), up-to-date AMD Radeon drivers for Macs.
 
 ### macOS on Linux (Darling)
 - [**darling**](https://github.com/ztancrell/darling) `C/Objective-C` *AI-assisted*: my fork of [VibeDarling](https://github.com/VibeDarling)'s Darwin/macOS emulation layer (see [Upstream](#upstream)).
@@ -90,12 +88,10 @@ Each project below has a tag (entries under New are not tagged yet):
 
 ### Game decomps, rewrites & ports
 <sub>Private for now. Each needs your own copy of the game.</sub>
-- **MX vs ATV Reflex: Retuned** `C` *AI-assisted*: fan remaster patch for MX vs ATV Reflex (PC) that rewrites the game code in readable C, hooked in through `dinput8.dll`.
 - **Mercenaries 2: Rearmed** `C++` *AI-assisted*: fan decompilation of Mercenaries 2: World in Flames (PC), rewritten in readable C++ and loaded as a mod runtime plugin.
 - **vkMercs: Mercenaries 1 Reimagined** `C++` *AI-assisted*: unofficial PC port of the Xbox/PS2-only Mercenaries: Playground of Destruction, with a new Vulkan renderer and expanded sandbox.
-- **maxpayne-port** `C++` *AI-assisted*: native reimplementation of Max Payne (2001) for Linux and Windows, loading the data from your own install.
 - **hatred-decomp** `C++` *AI-assisted*: Hatred's game code, recovered from the native Linux build and rewritten as readable C++. The aim is OpenHatred, a Godot port running on your own copy's assets.
-- **true-fp-hatred** `C++` *AI-assisted*: unofficial first-person mod for Hatred (native Linux, UE4), loaded with `LD_PRELOAD`. Puts the camera at the hero's eyes; F6 switches back to top-down.
+  - **true-fp-hatred** `C++` *AI-assisted*: unofficial first-person mod for Hatred (native Linux, UE4), loaded with `LD_PRELOAD`. Puts the camera at the hero's eyes; F6 switches back to top-down.
 
 ### MapleStory 2
 - [**MS2Godot**](https://github.com/ztancrell/MS2Godot) `C#` *AI-assisted*: my fork of [riyukuro/MS2Godot](https://github.com/riyukuro/MS2Godot): a Godot 4 / C# client for MapleStory 2 private servers. Bring your own game data; parity target is the restored MS2Recomp client.
