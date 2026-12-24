@@ -114,9 +114,9 @@ Each project below has a tag (entries under New are not tagged yet):
 
 ## Recently active
 <!-- ACTIVE:START -->
+- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-24
 - [**xserver**](https://github.com/ztancrell/xserver): 2026-12-23
 - [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-23
-- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-23
 - [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen): 2026-12-23
 - [**gamebooster-rs**](https://github.com/ztancrell/gamebooster-rs): 2026-12-23
 <!-- ACTIVE:END -->
