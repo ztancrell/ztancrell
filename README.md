@@ -98,6 +98,8 @@ Each project below has a tag (entries under New are not tagged yet):
 - [**Maple2**](https://github.com/ztancrell/Maple2) `C#` *AI-assisted*: my fork of [MS2Community/Maple2](https://github.com/MS2Community/Maple2): a server emulator for MapleStory 2.
 
 <!-- NEW:START -->
+### New
+- [**UnrealEngine**](https://github.com/ztancrell/UnrealEngine) `C++`: my fork of [UnrealEngine/UnrealEngine](https://github.com/UnrealEngine/UnrealEngine): Unreal Engine source code. By downloading or using Unreal Engine, you are agreeing to be bound by the Unreal Engine EULA (LICENSE.txt or https://www.unrealengine.com/eula). Depending on how you use it, you may be obligated to pay Epic royalty payments, seat subscription fees, or a combination.
 <!-- NEW:END -->
 
 ### Windows & gaming
@@ -114,11 +116,11 @@ Each project below has a tag (entries under New are not tagged yet):
 
 ## Recently active
 <!-- ACTIVE:START -->
+- [**UnrealEngine**](https://github.com/ztancrell/UnrealEngine): 2026-12-25
 - [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-24
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-12-24
 - [**xserver**](https://github.com/ztancrell/xserver): 2026-12-23
 - [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen): 2026-12-23
-- [**gamebooster-rs**](https://github.com/ztancrell/gamebooster-rs): 2026-12-23
 <!-- ACTIVE:END -->
 
 ## Contact
