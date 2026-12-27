@@ -123,11 +123,11 @@ https://ztancrell.github.io/resume/
 
 ## Recently active
 <!-- ACTIVE:START -->
+- [**resume**](https://github.com/ztancrell/resume): 2026-12-27
 - [**UnrealEngine**](https://github.com/ztancrell/UnrealEngine): 2026-12-25
 - [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-24
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-12-24
 - [**xserver**](https://github.com/ztancrell/xserver): 2026-12-23
-- [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen): 2026-12-23
 <!-- ACTIVE:END -->
 
 ## Contact
