@@ -9,6 +9,13 @@ Each project below has a tag (entries under New are not tagged yet):
 - *AI-assisted*: I direct, test and ship; AI helps with the work.
 - *By hand, AI-improved*: I wrote it by hand, then used AI to improve it.
 
+## Resume
+[**View my resume**](https://ztancrell.github.io/resume/) ([source](https://github.com/ztancrell/resume)), or copy the link:
+
+```
+https://ztancrell.github.io/resume/
+```
+
 ## Highlights
 - **19 merged upstream PRs**, mostly in XLibre and Darling: X server, kernel layer and system libraries ([table below](#upstream)).
 - **My own X11 desktop stack:** [homestead](https://github.com/ztancrell/homestead), my patched XLibre server, drivers, window manager and panel, built from source and running daily on Artix.
