@@ -123,8 +123,8 @@ https://ztancrell.github.io/resume/
 
 ## Recently active
 <!-- ACTIVE:START -->
-- [**xserver**](https://github.com/ztancrell/xserver): 2026-12-28
-- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-28
+- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-29
+- [**xserver**](https://github.com/ztancrell/xserver): 2026-12-29
 - [**resume**](https://github.com/ztancrell/resume): 2026-12-27
 - [**UnrealEngine**](https://github.com/ztancrell/UnrealEngine): 2026-12-25
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-12-24
