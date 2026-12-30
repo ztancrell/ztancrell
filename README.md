@@ -123,7 +123,7 @@ https://ztancrell.github.io/resume/
 
 ## Recently active
 <!-- ACTIVE:START -->
-- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-29
+- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-30
 - [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-29
 - [**resume**](https://github.com/ztancrell/resume): 2026-12-29
 - [**homestead**](https://github.com/ztancrell/homestead): 2026-12-29
