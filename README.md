@@ -115,6 +115,7 @@ https://ztancrell.github.io/resume/
 - [**SSLGearGrabber**](https://github.com/ztancrell/SSLGearGrabber) `AutoHotkey` *by hand, AI-improved*: automated gear collection for ShellShock Live.
 
 ### Fun & old projects
+- [**BugHunt**](https://github.com/ztancrell/BugHunt) `Java` *by hand, AI-improved*: a top-down bug shooter in Java Swing, in the spirit of Left 4k Dead. Heavily work in progress.
 - [**NoAfkGTA**](https://github.com/ztancrell/NoAfkGTA) `AutoHotkey` *by hand, AI-improved*: prevents AFK status in GTA Online.
 - [**JavaArgGen**](https://github.com/ztancrell/JavaArgGen) `Java` *by hand, AI-improved*: a desktop app that generates Java launch arguments for Minecraft.
 - [**computercraft-mining-script**](https://github.com/ztancrell/computercraft-mining-script) `Lua` *AI-assisted*: a ComputerCraft script that has a Minecraft turtle mine 3x3 tunnels.
