@@ -124,11 +124,11 @@ https://ztancrell.github.io/resume/
 
 ## Recently active
 <!-- ACTIVE:START -->
+- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-31
+- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-31
+- [**tint2**](https://github.com/ztancrell/tint2): 2026-12-31
+- [**openbox-patchwork**](https://github.com/ztancrell/openbox-patchwork): 2026-12-31
 - [**BugHunt**](https://github.com/ztancrell/BugHunt): 2026-12-31
-- [**ghidra-rs**](https://github.com/ztancrell/ghidra-rs): 2026-12-31
-- [**zpt-artix**](https://github.com/ztancrell/zpt-artix): 2026-12-29
-- [**resume**](https://github.com/ztancrell/resume): 2026-12-29
-- [**homestead**](https://github.com/ztancrell/homestead): 2026-12-29
 <!-- ACTIVE:END -->
 
 ## Contact
